@@ -1,0 +1,29 @@
+## Visual Studio
+.vs/
+[Db]b/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPS/
+[Rr]elease/
+[Rr]eleasePS/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bbuild/
+bin/
+obj/
+
+## Visual Studio Code
+.vscode/
+
+## Rider
+.idea/
+
+## OS files
+Thumbs.db
+Desktop.ini
